@@ -39,10 +39,25 @@ jobs:
             -p 127.0.0.1:8000:8000 \
             policy-assist-ai:ci
 
-          curl --fail --retry 15 \
-            --retry-connrefused \
-            --retry-delay 2 \
-            http://127.0.0.1:8000/health
+          for attempt in {1..30}; do
+            if curl --fail --silent --show-error \
+              --max-time 3 \
+              http://127.0.0.1:8000/health; then
+              echo "Application is healthy"
+              exit 0
+            fi
+
+            echo "Waiting for application startup..."
+
+            if [ "$(docker inspect -f '{{.State.Running}}' policy-assist-ci)" != "true" ]; then
+              break
+            fi
+
+            sleep 2
+          done
+
+          docker logs policy-assist-ci
+          exit 1
 
       - name: Clean up container
         if: always()
