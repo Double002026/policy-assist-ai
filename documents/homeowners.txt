@@ -1,0 +1,16 @@
+
+Policy ID: HO-001
+Policy Type: Homeowners Insurance
+
+Section 1: Fire Damage
+Accidental fire damage to the insured dwelling is covered.
+
+Section 2: Water Damage
+Sudden and accidental water damage caused by burst pipes
+is covered.
+
+Section 3: Flood Damage
+Flooding caused by rising external water is excluded.
+
+Section 4: Deductible
+The standard deductible is $1,500.

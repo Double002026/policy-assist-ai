@@ -1,0 +1,15 @@
+Policy ID: AUTO-001
+Policy Type: Automobile Insurance
+
+Section 1: Collision Coverage
+Damage resulting from collisions with other vehicles
+or objects is covered.
+
+Section 2: Comprehensive Coverage
+Theft, vandalism and hail damage are covered.
+
+Section 3: Maintenance
+Routine mechanical repairs and maintenance are excluded.
+
+Section 4: Deductible
+The standard collision deductible is $500.

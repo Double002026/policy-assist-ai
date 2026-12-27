@@ -1,0 +1,15 @@
+Policy ID: RENT-001
+Policy Type: Renters Insurance
+
+Section 1: Personal Property
+Personal belongings damaged by covered fires
+or stolen during a burglary are covered.
+
+Section 2: Building Damage
+Structural damage to the rental building is excluded.
+
+Section 3: Liability
+Personal liability coverage is limited to $100,000.
+
+Section 4: Deductible
+The standard deductible is $250.
